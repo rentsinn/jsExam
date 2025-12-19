@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фрукты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="test-container">
+        <div class="header" id="test-header">
+            <div class="timer" id="timer">10</div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+        
+        <div class="question-container" id="question-container">
+            <h2 id="question-text">Яблоко?</h2>
+            <div class="options" id="options"></div>
+        </div>
+        
+        <div class="exit-button-container">
+            <button id="exit-btn">Выход в меню</button>
+        </div>
+        
+        <div class="results" id="results" style="display:none;">
+        <h2 id="score-text">Результаты появятся здесь</h2>
+
+        <img src="images/result.svg" alt="Результат теста" class="result-image">
+
+        <button id="back-btn">Назад в меню </button>
+     </div>
+
+    <script src="js/tests-data.js"></script>
+    <script src="js/test.js"></script>
+</body>
+</html>

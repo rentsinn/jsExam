@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LittleQuiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    
+    <div class="container">
+       <img src="images/logo.svg" alt="" class="logo">
+       <img src="images/main.svg" alt="" class="main_image">
+       <h3>Простая платформа с развивающими викторинами для детей.<br>
+        Помогает узнать новое, проверить знания и весело провести время.<br>
+        Все материалы адаптированы для восприятия детей 5-8 лет.</h3>
+        <h1> Выбери тест</h1>
+    
+        <div class="tests">
+            <button class="test-btn" data-test="animals">
+                 Животные 
+                <span class="progress" id="animals-progress">0%</span>
+            </button>
+            
+            <button class="test-btn" data-test="colors">
+                 Цвета 
+                <span class="progress" id="colors-progress">0%</span>
+            </button>
+            
+            <button class="test-btn" data-test="fruits">
+                 Фрукты 
+                <span class="progress" id="fruits-progress">0%</span>
+            </button>
+            
+        </div>
+        <footer>
+         <div class="footer-content">
+          <h4>© 2025 LittleQuiz. Весёлые развивающие викторины для детей!<br>
+           Сайт создан с любовью для любознательных умников и умниц</h4>
+         </div>
+       </footer>
+    
+    </div>
+    <script src="js/tests-data.js"></script>
+    <script src="js/menu.js"></script>
+
+</body>
+</html>
